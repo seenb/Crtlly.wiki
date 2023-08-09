@@ -1,2 +1,2 @@
-Welcome to the Crtlly wiki!
-[https://www.crtlly.com/home](Website)
+Welcome to the Crtlly wiki
+Website: https://www.crtlly.com/home
